@@ -1,0 +1,3 @@
+Vexor Client is a modified version of a GPL-3.0 licensed Minecraft client by 4ldenz.
+Changed from December 2026 to January 2027: port to Minecraft 26.3 and Vulkan, all gameplay-changing functions removed, new name, new screens, Vexor Phone.
+License: GNU General Public License v3.0, see LICENSE. Source code: https://github.com/Void10394/vexor-client

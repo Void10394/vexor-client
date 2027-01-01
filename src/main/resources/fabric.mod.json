@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "id": "fpsextra",
+  "version": "1.0.92+mc26.3-b92",
+  "name": "Vexor Client",
+  "description": "Vexor Client: FPS, HUD, visuals and the Vexor Phone for Minecraft 26.3.",
+  "authors": [
+    "Skipi"
+  ],
+  "contact": {
+    "sources": "https://github.com/Void10394/vexor-client",
+    "homepage": "https://vexorclient.pages.dev"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "assets/vexor/icons/icon_128.png",
+  "environment": "client",
+  "mixins": [
+    "vexor.mixins.json"
+  ],
+  "entrypoints": {
+    "client": [
+      "net.vexor.client.VexorClientMod",
+      "com.vexor.brain.UpdateNotice",
+      "com.vexor.phone.PhoneClient"
+    ],
+    "vexor": [
+      "com.vexor.access.AccessAddon",
+      "com.vexor.fpsoverview.FpsOverviewAddon",
+      "com.vexor.chinesehat.ChineseHatAddon",
+      "com.vexor.brain.BrainAddon"
+    ]
+  },
+  "custom": {
+    "modmenu": {
+      "links": {}
+    }
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "fabric-api": "*",
+    "java": ">=25",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-rendering-fluids-v1": ">=2.0.0",
+    "fabric-resource-loader-v0": "*",
+    "fabric-screen-api-v1": "*",
+    "fabric-key-mapping-api-v1": "*"
+  },
+  "breaks": {
+    "embeddium": "*",
+    "optifabric": "*",
+    "canvas": "*",
+    "optimalaim": "<2.0.0",
+    "sodium-blendingregistry": "*",
+    "ocrenderfix_sodium": "*",
+    "betterfpsdist": "<=1.21-4.5",
+    "bobby": "<5.2.4",
+    "chunksfadein": "<2.0.2-1.21.2",
+    "cull-less-leaves": "<=1.3.0",
+    "cullleaves": "<=3.4.0-fabric",
+    "custom_hud": "<3.4.2",
+    "farsight": "<=1.21-4.3",
+    "iceberg": "<1.2.7",
+    "movingelevators": "<=1.4.7",
+    "notenoughcrashes": "<4.4.8",
+    "noxesium": "<2.3.3",
+    "reeses-sodium-options": "<2.0.2",
+    "fabric-api": "<0.140.0",
+    "sodium-extra": "<0.8.0",
+    "audio_engine_tweaks": "<1.2.12",
+    "sspb": "<6.0.0",
+    "moreculling": "<1.6.0-beta.2",
+    "simply-no-shading": "<7.6.2",
+    "betterend": "<=21.0.11",
+    "enchanteds_sodium_options": "<1.0.1"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/imgui-java-binding-1.90.0.jar"
+    },
+    {
+      "file": "META-INF/jars/imgui-java-lwjgl3-1.90.0.jar"
+    },
+    {
+      "file": "META-INF/jars/imgui-java-natives-linux-1.90.0.jar"
+    },
+    {
+      "file": "META-INF/jars/imgui-java-natives-macos-1.90.0.jar"
+    },
+    {
+      "file": "META-INF/jars/imgui-java-natives-windows-1.90.0.jar"
+    }
+  ],
+  "contributors": [
+    "4ldenz (original author)"
+  ]
+}

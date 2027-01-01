@@ -1,0 +1,268 @@
+{
+  "presets": [
+    {
+      "vexorProfile": 2,
+      "name": "Horus",
+      "data": {
+        "modules": {
+          "version": 3,
+          "modules": {
+            "auto-reconnect": {
+              "enabled": true
+            },
+            "weather-notifier": {
+              "enabled": true
+            },
+            "swing-animation": {
+              "enabled": true
+            },
+            "weapon-inspect": {
+              "enabled": true
+            },
+            "hand-pose": {
+              "enabled": true
+            },
+            "hand-aura": {
+              "enabled": true
+            },
+            "fullbright": {
+              "enabled": true
+            },
+            "block-overlay": {
+              "enabled": true
+            },
+            "custom-fov": {
+              "enabled": true
+            },
+            "zoom": {
+              "keybind": 67,
+              "holdMode": true
+            },
+            "custom-crosshair": {
+              "enabled": true
+            },
+            "custom-glint": {
+              "enabled": true
+            },
+            "hit-particles": {
+              "enabled": true
+            },
+            "totem-spirit": {
+              "enabled": true
+            },
+            "particles": {
+              "enabled": true
+            },
+            "motion-blur": {
+              "enabled": true
+            },
+            "atmosphere": {
+              "enabled": true
+            },
+            "color-grading": {
+              "enabled": true
+            },
+            "jump-circles": {
+              "enabled": true
+            },
+            "character-3d": {
+              "enabled": true
+            },
+            "floating-relics": {
+              "enabled": true
+            },
+            "hud": {
+              "enabled": true,
+              "settings": {
+                "coordinates": false,
+                "nether-coordinates": false,
+                "module-list": false
+              }
+            },
+            "spotify-hud": {
+              "enabled": true
+            },
+            "hotkeys": {
+              "enabled": true
+            },
+            "discord-presence": {
+              "enabled": true
+            }
+          }
+        },
+        "hud": {
+          "layout": {
+            "version": 11,
+            "elements": [
+              {
+                "id": "info_bar",
+                "x": 828.5,
+                "y": 21.5,
+                "width": 279,
+                "height": 31,
+                "visible": true,
+                "scale": 1.1500016,
+                "anchorX": 1,
+                "anchorBottom": false,
+                "refScreenW": 1920,
+                "refScreenH": 1009,
+                "autoPlaced": false,
+                "placedGuiScale": 0,
+                "placedUiScale": 0
+              },
+              {
+                "id": "coordinates",
+                "x": 10,
+                "y": 10,
+                "width": 59,
+                "height": 1,
+                "visible": true,
+                "scale": 1,
+                "anchorX": 0,
+                "anchorBottom": false,
+                "refScreenW": 1920,
+                "refScreenH": 1009,
+                "autoPlaced": false,
+                "placedGuiScale": 0,
+                "placedUiScale": 0
+              },
+              {
+                "id": "module_list",
+                "x": 1841,
+                "y": 588,
+                "width": 79,
+                "height": 421,
+                "visible": true,
+                "scale": 0.5999999,
+                "anchorX": 2,
+                "anchorBottom": true,
+                "refScreenW": 1920,
+                "refScreenH": 1009,
+                "autoPlaced": false,
+                "placedGuiScale": 0,
+                "placedUiScale": 0
+              },
+              {
+                "id": "potion_tracker",
+                "x": 1713,
+                "y": 978,
+                "width": 207,
+                "height": 21,
+                "visible": true,
+                "scale": 1,
+                "anchorX": 2,
+                "anchorBottom": true,
+                "refScreenW": 1920,
+                "refScreenH": 1009,
+                "autoPlaced": false,
+                "placedGuiScale": 0,
+                "placedUiScale": 0
+              },
+              {
+                "id": "spotify",
+                "x": 1540,
+                "y": 812,
+                "width": 361,
+                "height": 152,
+                "visible": true,
+                "scale": 1.0999999,
+                "anchorX": 2,
+                "anchorBottom": true,
+                "refScreenW": 1920,
+                "refScreenH": 1009,
+                "autoPlaced": false,
+                "placedGuiScale": 0,
+                "placedUiScale": 0
+              },
+              {
+                "id": "hotkeys",
+                "x": 1788,
+                "y": 218,
+                "width": 132,
+                "height": 99,
+                "visible": true,
+                "scale": 0.79999995,
+                "anchorX": 2,
+                "anchorBottom": false,
+                "refScreenW": 1920,
+                "refScreenH": 1009,
+                "autoPlaced": false,
+                "placedGuiScale": 0,
+                "placedUiScale": 0
+              },
+              {
+                "id": "armor_status",
+                "x": 1154,
+                "y": 972,
+                "width": 90,
+                "height": 33,
+                "visible": true,
+                "scale": 1,
+                "anchorX": 2,
+                "anchorBottom": true,
+                "refScreenW": 1920,
+                "refScreenH": 1009,
+                "autoPlaced": false,
+                "placedGuiScale": 0,
+                "placedUiScale": 0
+              },
+              {
+                "id": "item_cooldowns",
+                "x": 959.5,
+                "y": 805,
+                "width": 1,
+                "height": 51,
+                "visible": true,
+                "scale": 1,
+                "anchorX": 1,
+                "anchorBottom": true,
+                "refScreenW": 1920,
+                "refScreenH": 1009,
+                "autoPlaced": false,
+                "placedGuiScale": 0,
+                "placedUiScale": 0
+              }
+            ]
+          },
+          "theme": {
+            "corner-radius": 4,
+            "hud_info_bar.opacity": 0.2,
+            "hud_info_bar.background": "Flow",
+            "hud_coordinates.opacity": 0.2,
+            "hud_potions.opacity": 0.2,
+            "hud_region_map.color": {
+              "r": 0,
+              "g": 0,
+              "b": 0,
+              "a": 0
+            },
+            "hud_region_map.opacity": 0.2,
+            "hud_region_map.background": "Flow",
+            "hud_region_map.line-opacity": 1,
+            "hud_staff_list.opacity": 0.2,
+            "hud_staff_list.background": "Flow",
+            "hud_spotify.opacity": 0.4,
+            "hud_spotify.background": "Rings",
+            "hud_spotify.image-opacity": 0.5,
+            "hud_spotify.image-x": 0.7,
+            "hud_spotify.image-focus": 0.6,
+            "hud_spotify.line-opacity": 0.15,
+            "hud_hotkeys.opacity": 0.44,
+            "hud_hotkeys.background": "Flow",
+            "hud_hotkeys.line-opacity": 0.85,
+            "hud_radar.opacity": 0.5,
+            "hud_radar.background": "Flow",
+            "hud_radar.line-opacity": 1
+          }
+        },
+        "theme": {
+          "panels.image-opacity": 1,
+          "panels.image-scale": 1.1,
+          "panels.image-focus": 0,
+          "tabbar.image-x": 0.4,
+          "tabbar.image-focus": 0.85
+        }
+      }
+    }
+  ]
+}

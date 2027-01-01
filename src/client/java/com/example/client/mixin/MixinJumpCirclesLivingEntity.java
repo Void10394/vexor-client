@@ -1,0 +1,31 @@
+package com.example.client.mixin;
+
+import com.vexor.compat.Diag;
+import net.vexor.client.module.impl.render.JumpCirclesModule;
+import net.fabricmc.api.EnvType;
+import net.fabricmc.api.Environment;
+import net.minecraft.world.entity.LivingEntity;
+import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+@Environment(EnvType.CLIENT)
+@Mixin(LivingEntity.class)
+public abstract class MixinJumpCirclesLivingEntity {
+   @Inject(method = "jumpFromGround", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/LivingEntity;setDeltaMovement(DDD)V"))
+   private void vexor$jumpCircle(CallbackInfo ci) {
+      try {
+         this.vexor$jumpCircle$vb(ci);
+      } catch (Throwable var3) {
+         Diag.report(var3, "MixinJumpCirclesLivingEntity.vexor$jumpCircle");
+      }
+   }
+
+   private void vexor$jumpCircle$vb(CallbackInfo ci) {
+      Diag.hit("MixinJumpCirclesLivingEntity.vexor$jumpCircle");
+      if (JumpCirclesModule.active != null) {
+         JumpCirclesModule.onJump((LivingEntity)(Object)this);
+      }
+   }
+}

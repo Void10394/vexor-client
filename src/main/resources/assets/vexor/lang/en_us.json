@@ -1,0 +1,9 @@
+{
+  "key.vexor.open_gui": "Open Vexor",
+  "key.category.vexor.controls": "Vexor",
+  "key.category.vexor.phone": "Vexor Phone",
+  "key.vexor.phone": "Open / put away phone",
+  "key.vexor.phone_hold": "Keep phone in hand",
+  "key.vexor.phone_next": "Scroll phone down / next video",
+  "key.vexor.phone_previous": "Scroll phone up / previous video"
+}
